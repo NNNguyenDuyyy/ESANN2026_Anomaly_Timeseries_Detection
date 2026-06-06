@@ -11,6 +11,8 @@ Our model decomposes input windows into trend (low-frequency) and transient (hig
 A Cross-Attentive Transposed encoder enables to jointly model temporal evolution and inter-variable interactions.
 A simple MLP decoder for reconstruction.
 Anomaly scores are derived from reconstruction errors.
+<img width="2560" height="1038" alt="architecture" src="https://github.com/user-attachments/assets/e00baa12-be72-43b9-b735-923b0e5a5f0c" />
+
 
 ## Reproduction Steps
 ### Step 1. Download Dataset
