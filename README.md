@@ -1,8 +1,10 @@
-# Haar Frequency Decomposition with Cross-Attentive Transposed Representations for Time-Series Anomaly Detection
-ESANN_2026_Anomaly_Timeseries_Detection
+# Haar Frequency Decomposition with Cross-Attentive Transposed Representations for Time Series Anomaly Detection
+**Paper has been accepted at AIPR 2026**
 
-Official implementation for our ESANN 2026 paper:
-“Haar Frequency Decomposition with Cross-Attentive Transposed Representations for Time-Series Anomaly Detection.”
+AIPR_2026_Anomaly_Timeseries_Detection
+
+Official implementation for our AIPR 2026 paper:
+“Haar Frequency Decomposition with Cross-Attentive Transposed Representations for Time Series Anomaly Detection.”
 This work introduces an unsupervised model combining fixed one-level Haar decomposition, cross-attentive transposed encoder, and simple MLP decoder for robust time-series anomaly detection.
 
 ## Overview
@@ -100,12 +102,12 @@ After downloading, extract them into a folder named datasets in the same directo
 
 ### Step 2. Upload Notebook on Kaggle
 
-Upload **esann-2026-tsad.ipynb** on Kaggle
+Upload **aipr-2026-tsad.ipynb** on Kaggle
 
 
 ### Step 3. Run Notebook
 
-Open and execute all cells in esann-2026-tsad.ipynb:
+Open and execute all cells in aipr-2026-tsad.ipynb:
 
 Modify hyperparameters:
 
